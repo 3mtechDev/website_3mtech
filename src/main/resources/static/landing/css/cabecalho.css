@@ -1,0 +1,64 @@
+.cabecalho1 {
+    background-color:#0077B6;
+}
+.a_texto{
+    color: #fff;
+}
+.a_texto:hover{
+    color: #fff;
+}
+.cabecalho1_btn{
+    background-color: #000;
+    border: 1px solid #fff;
+    color: #fff;
+}
+.cabecalho1_btn:hover{
+    background-color: darkorange;
+    border: 1px solid #fff;
+    color: #fff;
+}
+
+.lista_cabecalho1_a{
+    background-color: #0077B6;
+    color: #fff;
+    border-radius: 10px;
+    padding: 9px;
+    font-size: medium;
+    font-weight: bold;
+}
+.lista_cabecalho1_a:hover{
+    background-color: #48CAE4;
+    color: #FFF;
+    border-radius: 10px;
+    padding: 9px;
+    font-size: medium;
+    font-weight: bold;
+}
+.lista_cabecalho1_a_menu{
+    background-color: #fff;
+    color: #000;
+    border-radius: 10px;
+    padding: 9px;
+    font-size: medium;
+    font-weight: bold;
+    
+
+}
+
+.lista_cabecalho1_a_menu {
+    transition: all 0.3s ease-in-out;
+    border-radius: 0px;
+}
+  
+.lista_cabecalho1_a_menu:hover {
+    background-color: #fff;
+    color: #000;
+    border-radius: 0px;
+    padding: 9px;
+    font-size: medium;
+    font-weight: bold;
+    border-bottom: 5px solid #48CAE4;
+}
+
+
+
